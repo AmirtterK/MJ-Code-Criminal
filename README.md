@@ -4,6 +4,8 @@
 
 MJ Code Criminal plays legendary Michael Jackson voice clips whenever your code has errors or your build fails.
 
+**Install from the VS Code Marketplace:** [MJ Code Criminal](https://marketplace.visualstudio.com/items?itemName=AmirtterK.mj-code-criminal)
+
 ## Features
 
 - **Iconic Clips**: Randomly plays "Shamone", "Hee-Hee", "Aaow!", and more when errors occur.
